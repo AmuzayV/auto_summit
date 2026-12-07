@@ -124,9 +124,9 @@ local checkpoints = {
 --==================================================
 
 local STEP_DELAY = 0.90
-local CP31_TO_SUMMIT_DELAY = 1
+local CP31_TO_SUMMIT_DELAY = 1.5
 local SUMMIT_WAIT_DELAY = 2.00
-local LASTCHECKPOINT_TO_CP1_DELAY = 2.00
+local LASTCHECKPOINT_TO_CP1_DELAY = 2.5
 local SUMMIT_RADIUS = 30
 
 local autoLastCheckpoint = false
